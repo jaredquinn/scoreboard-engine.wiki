@@ -4,10 +4,10 @@ To get started, check the README.md in the main area of the repository.
 
 For information on configuration you can find the:
 
-- Supported [Widgets](widgets).
+- Supported [Widgets](Widgets).
 
 For getting up and running with common broadcast software:
 
-- [vMix](vMix)
-- [OBS](obs)
+- [vMix](Quickstart-vMix)
+- [OBS](Quickstart-OBS)
 
