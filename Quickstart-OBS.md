@@ -1,8 +1,7 @@
-## OBS 
 
 For OBS and other systems using a web input; Scoreboard Engine provides a simple Javascript library and hosting for your HTML title.
 
-### Create the HTML Title
+## Create the HTML Title
 
 Refer to the HTML pages in the `examples` directory for demonstrations.
 
@@ -24,7 +23,7 @@ To update an element's content with a value from the scoreboard engine simply ad
 
 Pages in the /pages folder are served at http://localhost:3000/pages/...
 
-## Add to OBS
+## Add as Browser Input to OBS
 
 Add a "Browser" input to your OBS Scene:
 
