@@ -1,3 +1,42 @@
+# Counter
+
+A counter that can count, up or down, increment or decrement, great for tracking scores.
+
+## Configuration
+
+```xml
+    <widget>
+        <id>home_goals</id>
+        <type>Counter</type>
+
+        <initial_value>0</initial_value>
+        <increments>
+                <value>4</value>
+                <value>2</value>
+                <value>1</value>
+        </increments>    
+     </widget>
+```
+
+### Configuration Values
+
+- `id` (string) - Unique ID for this counter.
+- `initial_value` (integer) - Value to set the timer to when initializing/resetting.
+- `increments` (list of integer) - list of <value> nodes containing the values for convenience buttons in the UI.
+
+## API Actions
+
+|Action|Value Type|Description|
+|---|---|---|
+|increment|integer|Increment the counter (default 1)|
+|decrement|integer|Decrement the counter (default 1)|
+|reset|integer|Reset to initial value|
+
+## Flat JSON Structure
+
+The primary value of the field contains the current value only.
+
+
 # Timer
 
 A timer that counts up and down in seconds and additionally tracks any paused (stoppage time).
@@ -24,6 +63,7 @@ A timer that counts up and down in seconds and additionally tracks any paused (s
 
 ### Configuration values
 
+- `id` (string) - Unique ID for this timer.
 - `initial_seconds` (integer) - Value to set the timer to when initializing/resetting.
 - `is_down` (bool) - True for countdown and false for countup timers
 - `min_value` (integer) - Lowest value allowed for timer (in seconds)
@@ -48,7 +88,7 @@ A timer that counts up and down in seconds and additionally tracks any paused (s
 |pause||Toggle Pause state of timer|
 |reset||Perform reset of timer and set to unpaused, stopped, also clears stoppage time|
 
-## Flat Data Structure
+## Flat JSON Structure
 
 The primary value of the field contains the current clock in seconds only.
 
