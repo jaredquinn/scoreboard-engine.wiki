@@ -22,7 +22,7 @@ A timer that counts up and down in seconds and additionally tracks any paused (s
     </widget>
 ```
 
-## Configuration values
+### Configuration values
 
 - `initial_seconds` (integer) - Value to set the timer to when initializing/resetting.
 - `is_down` (bool) - True for countdown and false for countup timers
