@@ -48,3 +48,15 @@ A timer that counts up and down in seconds and additionally tracks any paused (s
 |pause||Toggle Pause state of timer|
 |reset||Perform reset of timer and set to unpaused, stopped, also clears stoppage time|
 
+## Flat Data Structure
+
+The primary value of the field contains the current clock in seconds only.
+
+Additional values provided in the flat data structure are:
+
+- `_formatted_time` - Current value formatted with the format string
+- `_paused_formatted` - Current value of the stoppage clock formatted with the format string.
+- `_paused_time` - Current value of the stoppage clock in seconds
+- `_paused` - Boolean, true if clock is paused
+- `_running` - Boolean, true if clock is running
+
