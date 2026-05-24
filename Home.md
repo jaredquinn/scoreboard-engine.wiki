@@ -2,7 +2,7 @@
 
 To get started, check the README.md in the main area of the repository.
 
-For information on configuration you can find the:
+For information on configuration options, data available and API calls you can find the:
 
 - Supported [Widgets](Widgets).
 
