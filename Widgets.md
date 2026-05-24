@@ -36,13 +36,42 @@ A counter that can count, up or down, increment or decrement, great for tracking
 
 The primary value of the field contains the current value only.
 
+# Text
+
+A simple text field widget.
+
+**Configuration**
+
+```xml
+    <widget>
+        <id>description</id>
+        <type>Text</type>
+        <initial_value>ROUND 1 MATCH 1</initial_value>
+    </widget>
+```
+
+**Configuration Values**
+
+- `initial_value`: initial value to set the text to on scoreboard reset.
+
+**API Actions**
+
+|Action|Value Type|Description|
+|---|---|---|
+|set|string|Set the value of the widget to the current value string|
+
+**Flat JSON Structure**
+
+The primary value of the field contains the value.
+
 
 # Timer
 
-A timer that counts up and down in seconds and additionally tracks any paused (stoppage time).
+A timer that counts up and down in seconds and additionally tracks any paused (stoppage time) and the total ticks ticked (paused and running).
 
 * The master `is_running` value controls if the timer responds to ticks at all. 
 * The `is_paused` state controls if the ticks update the clock or the stoppage (pause) timer.
+* `total_time` always counts upwards, regardless of the direction of the clock (and therefore so does `total_formatted`).
 
 **Configuration**
 
@@ -97,6 +126,8 @@ Additional values provided in the flat data structure are:
 - `_formatted_time` - Current value formatted with the format string
 - `_paused_formatted` - Current value of the stoppage clock formatted with the format string.
 - `_paused_time` - Current value of the stoppage clock in seconds
+- `_total_formatted` - Current value of the total clock formatted with the format string.
+- `_total_time` - Current value of the total clock in seconds
 - `_paused` - Boolean, true if clock is paused
 - `_running` - Boolean, true if clock is running
 
