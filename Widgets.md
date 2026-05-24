@@ -2,7 +2,7 @@
 
 A counter that can count, up or down, increment or decrement, great for tracking scores.
 
-## Configuration
+**Configuration**
 
 ```xml
     <widget>
@@ -18,13 +18,13 @@ A counter that can count, up or down, increment or decrement, great for tracking
      </widget>
 ```
 
-### Configuration Values
+**Configuration Values**
 
 - `id` (string) - Unique ID for this counter.
 - `initial_value` (integer) - Value to set the timer to when initializing/resetting.
 - `increments` (list of integer) - list of <value> nodes containing the values for convenience buttons in the UI.
 
-## API Actions
+**API Actions**
 
 |Action|Value Type|Description|
 |---|---|---|
