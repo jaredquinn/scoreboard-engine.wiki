@@ -32,7 +32,7 @@ A counter that can count, up or down, increment or decrement, great for tracking
 |decrement|integer|Decrement the counter (default 1)|
 |reset|integer|Reset to initial value|
 
-## Flat JSON Structure
+**Flat JSON Structure**
 
 The primary value of the field contains the current value only.
 
@@ -44,7 +44,7 @@ A timer that counts up and down in seconds and additionally tracks any paused (s
 * The master `is_running` value controls if the timer responds to ticks at all. 
 * The `is_paused` state controls if the ticks update the clock or the stoppage (pause) timer.
 
-## Configuration
+**Configuration**
 
 ```xml
    
@@ -61,7 +61,7 @@ A timer that counts up and down in seconds and additionally tracks any paused (s
     </widget>
 ```
 
-### Configuration values
+**Configuration values**
 
 - `id` (string) - Unique ID for this timer.
 - `initial_seconds` (integer) - Value to set the timer to when initializing/resetting.
@@ -72,7 +72,7 @@ A timer that counts up and down in seconds and additionally tracks any paused (s
 - `reset_on_start` (bool) - Automatically reset the clock when starting
 
 
-## API Actions
+**API Actions**
 
 |Action|Value Type|Description|
 |---|---|---|
@@ -88,7 +88,7 @@ A timer that counts up and down in seconds and additionally tracks any paused (s
 |pause||Toggle Pause state of timer|
 |reset||Perform reset of timer and set to unpaused, stopped, also clears stoppage time|
 
-## Flat JSON Structure
+**Flat JSON Structure**
 
 The primary value of the field contains the current clock in seconds only.
 
