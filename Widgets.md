@@ -36,6 +36,54 @@ A counter that can count, up or down, increment or decrement, great for tracking
 
 The primary value of the field contains the current value only.
 
+# List
+
+A List is an integer value pointing to an item in a list.  
+
+**Configuration**
+
+```xml
+  <widget>
+        <id>period</id>
+        <type>List</type>
+        <initial_index>0</initial_index>
+        <options>
+            <option>PRE GAME</option>
+            <option>1ST QTR</option>
+            <option>1/4</option>
+            <option>2ND QTR</option>
+            <option>HALFTIME</option>
+            <option>3RD QTR</option>
+            <option>3/4</option>
+            <option>4TH QTR</option>
+            <option>FULLTIME</option>
+        </options>
+    </widget>
+```
+
+**Configuration Values**
+
+- `id` (string) - Unique ID for this counter.
+- `initial_index` (integer) - Value to set the List to when initializing/resetting.
+- `options` (list of option nodes) - list of <option> nodes containing the values to display for each index.
+
+**API Actions**
+
+|Action|Value Type|Description|
+|---|---|---|
+|next||Progress to next item|
+|previous||Go to previous item|
+|reset||Reset to initial value|
+|set|index|Set List to index value|
+
+**Flat JSON Structure**
+
+The primary value of this widget will contain the value of the currently selected option.
+
+Additionally:
+
+- `_index` will contain the current numerical index
+
 # Text
 
 A simple text field widget.
