@@ -1,5 +1,7 @@
 # Counter
 
+<img width="393" height="205" alt="image" src="https://github.com/user-attachments/assets/393c2af0-0fab-46ff-b44a-a32c2dacc1ca" />
+
 A counter that can count, up or down, increment or decrement, great for tracking scores.
 
 **Configuration**
@@ -37,6 +39,8 @@ A counter that can count, up or down, increment or decrement, great for tracking
 The primary value of the field contains the current value only.
 
 # List
+
+<img width="386" height="283" alt="image" src="https://github.com/user-attachments/assets/6fff2597-6745-4426-ab4d-3333d4151dec" />
 
 A List is an integer value pointing to an item in a list.  
 
@@ -86,6 +90,7 @@ Additionally:
 
 # Text
 
+
 A simple text field widget.
 
 **Configuration**
@@ -114,6 +119,8 @@ The primary value of the field contains the value.
 
 
 # Timer
+
+<img width="396" height="289" alt="image" src="https://github.com/user-attachments/assets/a23e801d-f7b5-4abd-b32e-76e9d95fe3e6" />
 
 A timer that counts up and down in seconds and additionally tracks any paused (stoppage time) and the total ticks ticked (paused and running).
 
