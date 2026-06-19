@@ -16,6 +16,8 @@ A counter that can count, up or down, increment or decrement, great for tracking
                 <value>2</value>
                 <value>1</value>
         </increments>    
+        <min_value>0</min_value>
+        <max_value>65535</max_value>
      </widget>
 ```
 
@@ -24,18 +26,26 @@ A counter that can count, up or down, increment or decrement, great for tracking
 - `id` (string) - Unique ID for this counter.
 - `initial_value` (integer) - Value to set the timer to when initializing/resetting.
 - `increments` (list of integer) - list of <value> nodes containing the values for convenience buttons in the UI.
-
+- `min_value` (integer) - Minimum value allowed to be set
+- `max_value` (integer) - Maximum value allowed to be set
 **API Actions**
 
 |Action|Value Type|Description|
 |---|---|---|
 |increment|integer|Increment the counter (default 1)|
 |decrement|integer|Decrement the counter (default 1)|
+|set|integer|Set to specific value|
+|set_min|integer|Set minimum allowed value|
+|set_max|integer|Set maximum allowed value|
 |reset|integer|Reset to initial value|
 
 **Flat JSON Structure**
 
-The primary value of the field contains the current value only.
+The primary value of the field contains the current value.
+Additionally:
+
+- `_min` will contain the current min allowed value
+- `_max` will contain the current max allowed value
 
 # List
 
