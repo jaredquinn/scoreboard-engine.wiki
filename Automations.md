@@ -22,6 +22,10 @@ Conditions evaluate properties exported via the engine's flat state layout (e.g.
 |++ | Directional Increment | True ONLY if the current value matches the target value AND the value stepped UP from the previous frame. | Advancing forwards through periods/halves.
 |-- | Directional Decrement | True ONLY if the current value matches the target value AND the value stepped DOWN from the previous frame. | Backwards operator changes or undo routines.
 
+# Values
+
+Any value available in the flattened widgets output is available for use for matching a condition;  you can see all of the attributes by hitting http://localhost:3000/widgets/flat
+
 # Configuration XML Schema
 
 Automations are declared inside your master configuration profiles under the root `<ScoreboardConfig>` block using `<trigger>` nodes.
