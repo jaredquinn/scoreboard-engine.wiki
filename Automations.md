@@ -10,21 +10,6 @@ One-Shot Execution: Once an edge boundary is crossed, the actions execute exactl
 
 Transaction Grouping: Multiple sequential mutations targeting the same widget are executed as a single unified frame transaction. The engine forces a manual recalculation pass right after, ensuring that inter-dependent updates (like set_min and set_max) don't overwrite each other's formatting outputs.
 
-# Condition Operators
-
-Conditions evaluate properties exported via the engine's flat state layout (e.g., `match_period_index`). The following condition operators are supported:
-
-| Operator | Type | Evaluation Rule | Use Case Example
-| -- | -- | -- | --
-|== | Scalar Equality | True if the current property matches the value within 0.01 tolerance. | Tracking clock boundaries or exact scores.
-|>= | Greater Than / Equal | True if current value is above or equal to target. | Triggering events when values pass ceilings.
-|<= | Less Than / Equal | True if current value is below or equal to floor. | Countdown timers hitting zero boundaries.
-|++ | Directional Increment | True ONLY if the current value matches the target value AND the value stepped UP from the previous frame. | Advancing forwards through periods/halves.
-|-- | Directional Decrement | True ONLY if the current value matches the target value AND the value stepped DOWN from the previous frame. | Backwards operator changes or undo routines.
-
-# Values
-
-Any value available in the flattened widgets output is available for use for matching a condition;  you can see all of the attributes by hitting http://localhost:3000/widgets/flat
 
 # Configuration XML Schema
 
@@ -46,6 +31,24 @@ Automations are declared inside your master configuration profiles under the roo
     </actions>
 </trigger>
 ```
+
+# Condition Operators
+
+Conditions evaluate properties exported via the engine's flat state layout (e.g., `match_period_index`). The following condition operators are supported:
+
+| Operator | Type | Evaluation Rule | Use Case Example
+| -- | -- | -- | --
+|== | Scalar Equality | True if the current property matches the value within 0.01 tolerance. | Tracking clock boundaries or exact scores.
+|>= | Greater Than / Equal | True if current value is above or equal to target. | Triggering events when values pass ceilings.
+|<= | Less Than / Equal | True if current value is below or equal to floor. | Countdown timers hitting zero boundaries.
+|++ | Directional Increment | True ONLY if the current value matches the target value AND the value stepped UP from the previous frame. | Advancing forwards through periods/halves.
+|-- | Directional Decrement | True ONLY if the current value matches the target value AND the value stepped DOWN from the previous frame. | Backwards operator changes or undo routines.
+
+
+# Values
+
+Any value available in the flattened widgets output is available for use for matching a condition;  you can see all of the attributes by hitting http://localhost:3000/widgets/flat
+
 
 # Supported Action Methods Reference
 
