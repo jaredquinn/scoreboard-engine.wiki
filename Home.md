@@ -10,6 +10,6 @@ For getting up and running with common broadcast software:
 
 - [vMix](Quickstart-vMix)
 - [OBS](Quickstart-OBS)
-- [CasparCG](Quickstar-CasparCG)
+- [CasparCG](Quickstart-CasparCG)
 
 
