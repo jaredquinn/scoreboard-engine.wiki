@@ -63,7 +63,7 @@ Automations are declared inside your master configuration profiles under the roo
 
 # Real-World Production Examples
 
-## Example A: Forward Match Period Sequencing
+## Example: Forward Match Period Sequencing
 
 This pattern relies on the ++ directional operator. It ensures that when an operator clicks the dashboard interface to advance from Halftime to the 2nd Half, the clock automatically resets its bounds and positions itself perfectly—but it will not fire if they roll backwards to fix a mistake.
 
@@ -103,24 +103,3 @@ This pattern relies on the ++ directional operator. It ensures that when an oper
     </actions>
 </trigger>
 ```
-
-## Example B: Auto-Stop on Wall Hit (Sport Agnostic)
-
-This uses your clock variables against static triggers to kill engine ticks the frame regulation values are achieved.
-
-```
-<trigger>
-    <condition>
-        <widget_id>match_clock</widget_id>
-        <operator>==</operator>
-        <value>2700.0</value> <!-- First half limit (45:00) -->
-    </condition>
-    <actions>
-        <action>
-            <target_id>match_clock</target_id>
-            <action>stop</action>
-        </action>
-    </actions>
-</trigger>
-```
-
